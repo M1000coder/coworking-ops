@@ -1,0 +1,26 @@
+{
+  "name": "coworking-ops",
+  "tagline": "Coworking Ops for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "coworking-ops",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "coworking-ops-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "coworking-ops-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "coworking-ops-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
