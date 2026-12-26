@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Desk occupancy",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Desks taken",
+    "default": 74.0
+   },
+   {
+    "label": "Desks total",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Revenue per desk",
+  "unit": "\u20ac/desk/month",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 28600.0
+   },
+   {
+    "label": "Desks",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Meeting room utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Booked hours",
+    "default": 212.0
+   },
+   {
+    "label": "Available hours",
+    "default": 320.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Member churn",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Left",
+    "default": 6.0
+   },
+   {
+    "label": "Members start",
+    "default": 118.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Private office share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Office revenue (\u20ac)",
+    "default": 16800.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 28600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Day pass revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Day passes",
+    "default": 86.0
+   },
+   {
+    "label": "Price (\u20ac)",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Tour conversion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Joined",
+    "default": 14.0
+   },
+   {
+    "label": "Tours",
+    "default": 38.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Cost per member",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Operating costs (\u20ac)",
+    "default": 21400.0
+   },
+   {
+    "label": "Members",
+    "default": 118.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Community event fill",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Attendees",
+    "default": 34.0
+   },
+   {
+    "label": "Capacity",
+    "default": 45.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Printing margin",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Print revenue (\u20ac)",
+    "default": 640.0
+   },
+   {
+    "label": "Print cost (\u20ac)",
+    "default": 310.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Break-even occupancy",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 22400.0
+   },
+   {
+    "label": "Desks",
+    "default": 96.0
+   },
+   {
+    "label": "Desk price (\u20ac)",
+    "default": 260.0
+   }
+  ],
+  "expr": "a/(b*c)*100"
+ },
+ {
+  "name": "Expansion payback months",
+  "unit": "months",
+  "fields": [
+   {
+    "label": "Fit-out cost (\u20ac)",
+    "default": 85000.0
+   },
+   {
+    "label": "Extra monthly profit (\u20ac)",
+    "default": 4200.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
